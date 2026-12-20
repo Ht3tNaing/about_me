@@ -1,5 +1,12 @@
 [
   {
+    "name": "PhaseTrace",
+    "subtitle": "Loudspeaker measurement",
+    "description": "PhaseTrace is a loudspeaker measurement app for live sound and installed PA. See how a system behaves at the microphone with a live spectrum, frequency response, phase, coherence, impulse, and delay. Compare cabinets from one fixed position and preview how level, delay, and polarity change the combined result.",
+    "logo": "phase-trace/assets/app_logo.png",
+    "url": "https://naikyee.com/phase-trace/"
+  },
+  {
     "name": "Lan Media",
     "subtitle": "Local HTTP File Server",
     "description": "Turn your phone into a local Wi-Fi server to share photos, videos, and folders with no internet, no account, and no cloud required. Other devices don't need the app installed—simply open the provided link or scan the QR code in any Web Browser to stream or download instantly.",

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhaseTrace | Loudspeaker measurement for Android</title>
+  <meta name="description" content="PhaseTrace measures loudspeaker level, phase, delay, and cancellation on Android. Live spectrum, frequency response, coherence, impulse, and cabinet comparison for live sound and installed PA." />
+  <meta name="author" content="Naing Htet Aung" />
+  <meta name="theme-color" content="#070b18" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PhaseTrace | Loudspeaker measurement for Android" />
+  <meta property="og:description" content="Check loudspeaker level, phase, delay, and cancellation. Compare cabinets from one microphone position." />
+  <meta property="og:url" content="https://naikyee.com/phase-trace/" />
+  <meta property="og:image" content="https://naikyee.com/phase-trace/assets/app_logo.png" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="PhaseTrace | Loudspeaker measurement for Android" />
+  <meta name="twitter:description" content="Check loudspeaker level, phase, delay, and cancellation on Android." />
+
+  <link rel="canonical" href="https://naikyee.com/phase-trace/" />
+  <link rel="icon" type="image/png" href="assets/app_logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="PhaseTrace">
+      <a class="brand" href="#top">
+        <img src="assets/app_logo.png" alt="" width="40" height="40" />
+        <span>PhaseTrace</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#measure">Measure</a></li>
+        <li><a href="#compare">Compare</a></li>
+        <li><a href="#setup">Setup</a></li>
+        <li><a href="privacy/">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <img class="hero-logo" src="assets/app_logo.png" alt="PhaseTrace" width="84" height="84" />
+        <p class="eyebrow">Live sound and installed PA</p>
+        <h1>Check loudspeaker level, phase, delay, and cancellation on Android.</h1>
+        <p class="lede">
+          PhaseTrace is a loudspeaker measurement app for live sound and installed PA. See how a system behaves at the microphone with a live spectrum, frequency response, phase, coherence, impulse, and delay. Compare cabinets from one fixed position and preview how level, delay, and polarity change the combined result.
+        </p>
+        <p class="lede">
+          Use it when you need a practical check of speaker alignment, subwoofer timing, and cabinet summation before or during a show.
+        </p>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.nai.paaudio">
+          <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" height="78" />
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-label="App views">
+      <div class="container">
+        <div class="card-grid">
+          <img src="assets/01-phase.png" alt="Compare phase traces. Wrapped and unwrapped phase from 20 Hz to 200 Hz on two channels." />
+          <img src="assets/02-coherence.png" alt="Check signal coherence from 20 Hz to 20 kHz." />
+          <img src="assets/03-impulse.png" alt="Inspect impulse peaks and the arrival candidate." />
+          <img src="assets/04-delay.png" alt="Measure arrival delay, with correlation lag, confidence, and distance." />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="measure">
+      <div class="container split">
+        <h2 class="section-title">Measure</h2>
+        <ul class="feature-list">
+          <li>Live spectrum with average, peak hold, and max hold</li>
+          <li>Frequency response magnitude</li>
+          <li>Phase and coherence</li>
+          <li>Impulse response and arrival delay</li>
+          <li>Full-range view from 20 Hz to 20 kHz, or a subwoofer view from 20 Hz to 200 Hz</li>
+          <li>The phone microphone, a USB microphone, or a USB audio interface</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="container split">
+        <h2 class="section-title">Compare speakers</h2>
+        <p class="section-lead">Keep the microphone in one place. Measure each cabinet alone, then all of them together.</p>
+        <ul class="feature-list">
+          <li>Bass track with a phone or USB microphone, including a repeat of the first cabinet to check timing</li>
+          <li>Levels-only comparison of any repeated audio, using waveform level without phase or delay</li>
+          <li>Wired reference with a two-channel USB interface and an electrical loopback, for transfer measurement and a cancellation preview</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="container split">
+        <h2 class="section-title">Signal, setup, and projects</h2>
+        <ul class="feature-list">
+          <li>Built-in signal generator: sine, white noise, pink noise, log sweep, periodic sweep, and stepped sine</li>
+          <li>Audio setup for inputs, outputs, USB access, sample rate, and channels</li>
+          <li>Save comparisons as projects and open them again later</li>
+          <li>Import a microphone calibration file (TXT or CSV) as a display correction for magnitude. Saved captures stay raw. The correction changes the drawn magnitude only and does not give an absolute SPL reading.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="screens" aria-label="Screenshots">
+      <div class="container">
+        <h2 class="section-title">On the phone</h2>
+        <div class="shot-grid">
+          <img src="assets/Screenshot_20261220_091813.jpg" alt="Live spectrum of a sine tone, marked approximate and in dBFS, not SPL." />
+          <img src="assets/Screenshot_20261220_100835.jpg" alt="Compare view with speaker A and speaker B waveforms overlaid." />
+          <img src="assets/Screenshot_20261220_100915.jpg" alt="Compare view showing speaker A and speaker B arrivals near 77.6 milliseconds." />
+          <img src="assets/Screenshot_20261220_091949.jpg" alt="Audio setup listing built-in, Bluetooth, and other inputs, plus the signal output." />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="note">
+          <p>Results depend on the setup. A built-in phone microphone is treated as approximate and is meant for a quick look. Phase, delay, and cancellation need a stable microphone position, the same gain, and the same signal on every pass. The delay shown is the arrival difference at the microphone. One delay value does not align two loudspeakers at every frequency. For transfer measurements, use a USB interface with a reference loopback.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.nai.paaudio">
+        <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" height="78" />
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://naikyee.com">naikyee.com</a>
+        <a href="privacy/">Privacy</a>
+      </nav>
+      <p class="fine-print">PhaseTrace · com.nai.paaudio</p>
+    </div>
+  </footer>
+</body>
+</html>

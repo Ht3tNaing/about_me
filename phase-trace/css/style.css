@@ -1,14 +1,14 @@
 :root {
-  --bg: #070b18;
-  --bg-elevated: #10182c;
-  --surface: rgba(255, 255, 255, 0.04);
-  --border: rgba(255, 255, 255, 0.1);
-  --text: #f4f7ff;
-  --muted: #a8b3c9;
-  --blue: #5b7cff;
-  --purple: #9b6bff;
-  --link: #9eb0ff;
-  --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  --bg: #ffffff;
+  --bg-elevated: #f4f7fb;
+  --surface: #f4f7fb;
+  --border: #e3e8ef;
+  --text: #0f172a;
+  --muted: #5b6676;
+  --blue: #3d5ce0;
+  --purple: #7a4de0;
+  --link: #3d5ce0;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
   --radius: 18px;
   --max: 1080px;
   --header-h: 72px;
@@ -30,8 +30,8 @@ html {
 body {
   font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
   background:
-    radial-gradient(900px 480px at 88% -8%, rgba(155, 107, 255, 0.28), transparent 58%),
-    radial-gradient(760px 420px at -8% 0%, rgba(76, 111, 255, 0.32), transparent 52%),
+    radial-gradient(900px 480px at 88% -8%, rgba(155, 107, 255, 0.12), transparent 58%),
+    radial-gradient(760px 420px at -8% 0%, rgba(76, 111, 255, 0.14), transparent 52%),
     var(--bg);
   color: var(--text);
   line-height: 1.65;
@@ -66,7 +66,7 @@ a:focus-visible,
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(7, 11, 24, 0.78);
+  background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
